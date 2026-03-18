@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incredible India | Travel App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">BharatTravel</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Experience the Soul of India</h1>
+                <p>From the peaks of the Himalayas to the backwaters of Kerala.</p>
+                <button class="cta-btn">Start Your Journey</button>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <h2>Why Choose Our App?</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h3>Curated Itineraries</h3>
+                    <p>Expert-led tours tailored to your interests and pace.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Local Guides</h3>
+                    <p>Deep dive into history with certified local storytellers.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Safe Travel</h3>
+                    <p>24/7 support and verified stays across the country.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="destinations" class="destinations">
+            <h2>Popular Destinations</h2>
+            <div class="dest-grid">
+                
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80" alt="Kerala Backwaters">
+                    <div class="card-content">
+                        <h3>Kerala</h3>
+                        <p>Relax in the serene backwaters and lush greenery of God's Own Country.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?auto=format&fit=crop&w=800&q=80" alt="Jaipur City">
+                    <div class="card-content">
+                        <h3>Jaipur</h3>
+                        <p>Explore the Pink City’s majestic forts and vibrant local markets.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Plan Your Trip</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Tell us about your dream trip..." rows="5"></textarea>
+                <button type="submit" class="cta-btn">Get Updates</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BharatTravel App. Explore Responsibly.</p>
+    </footer>
+
+</body>
+</html>
